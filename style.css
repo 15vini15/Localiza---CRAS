@@ -1,0 +1,219 @@
+/* --- VARIÁVEIS E FONTE --- */
+:root {
+    --verde-cad: #009145;
+    --azul-gov: #00315a;
+    --branco: #ffffff;
+    --cinza-fundo: #f3f4f6;
+    --cinza-texto: #4b5563;
+    --sombra: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; /* A fonte foi trocada aqui */
+    background-color: var(--cinza-fundo);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Também adicione esta linha para garantir que o campo de busca use a mesma fonte */
+input {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* --- BARRA JARDIM - CE --- */
+.barra-municipio {
+    width: 100%;
+    background-color: var(--branco);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+}
+
+.faixa-verde {
+    height: 6px;
+    background-color: var(--verde-cad);
+}
+
+.conteudo-header {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bloco-prefeitura {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-prefeitura {
+    height: 50px; /* Ajuste conforme o formato da sua logo */
+    width: auto;
+}
+
+.info-prefeitura {
+    display: flex;
+    flex-direction: column;
+}
+
+.cidade {
+    color: var(--azul-gov);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.secretaria {
+    color: var(--cinza-texto);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.sistema-nome {
+    background-color: var(--verde-cad);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/* --- CONTAINER PRINCIPAL --- */
+.container {
+    background: var(--branco);
+    width: 92%;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--sombra);
+    text-align: center;
+    border-top: 6px solid var(--azul-gov);
+}
+
+.logo-cad {
+    max-width: 160px;
+    margin-bottom: 15px;
+}
+
+h2 { 
+    color: var(--azul-gov); 
+    font-weight: 800; 
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+/* --- BOTÕES --- */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+.btn-filtro {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    color: #374151;
+    transition: 0.2s;
+}
+
+.btn-filtro:hover {
+    border-color: var(--verde-cad);
+    color: var(--verde-cad);
+}
+
+.btn-filtro.active {
+    background: var(--verde-cad);
+    color: white;
+    border-color: var(--verde-cad);
+}
+
+/* --- BUSCA --- */
+input {
+    width: 100%;
+    padding: 18px;
+    border: 2px solid #e5e7eb;
+    border-radius: 14px;
+    font-size: 16px;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--verde-cad);
+    box-shadow: 0 0 0 4px rgba(0, 145, 69, 0.1);
+    outline: none;
+}
+
+/* --- RESULTADO --- */
+.cras-badge {
+    background: linear-gradient(135deg, var(--verde-cad), #10b981);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 26px;
+    font-weight: 800;
+    margin-top: 30px;
+}
+
+.info-local {
+    background: #fafafa;
+    padding: 15px;
+    border: 1px solid #f3f4f6;
+    border-top: none;
+    border-radius: 0 0 15px 15px;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .conteudo-header { flex-direction: column; gap: 15px; padding: 20px; }
+    .bloco-prefeitura { flex-direction: column; text-align: center; }
+}
+/* --- ESTILO DO RODAPÉ --- */
+.rodape-sistema {
+    width: 100%;
+    background-color: var(--branco); /* Fundo branco por segurança */
+    margin-top: auto; /* Empurra o rodapé para o fim da página se houver pouco conteúdo */
+    padding: 20px 0;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+}
+
+.container-rodape {
+    width: 90%;
+    max-width: 1000px; /* Alinhado com a largura do cabeçalho */
+    text-align: center;
+}
+
+.img-rodape {
+    width: 100%;      /* A imagem ocupa toda a largura do container */
+    max-width: 800px; /* Mas não passa de 800px para não ficar gigante */
+    height: auto;     /* Mantém a proporção */
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.05)); /* Sombra leve opcional */
+}
+
+/* Garante que o corpo da página ocupe todo o espaço para o rodapé não subir */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta CRAS - Jardim CE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="barra-municipio">
+        <div class="faixa-verde"></div>
+        <div class="conteudo-header">
+            <div class="bloco-prefeitura">
+                <img src="img/logo prefeitura.png" alt="Logo Prefeitura" class="logo-prefeitura">
+                <div class="info-prefeitura">
+                    <span class="cidade">PREFEITURA DE JARDIM - CEARÁ</span>
+                    <span class="secretaria">Secretaria de Desenvolvimento Social e do Trabalho</span>
+                </div>
+            </div>
+            <div class="sistema-nome">
+                Cadastro Único
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="card-header">
+            <img src="img/logo.png" alt="Logo Cadastro Único" class="logo-cad">
+            <h2>Localize seu CRAS</h2>
+            <p>Selecione uma categoria e informe o nome da localidade.</p>
+        </div>
+        
+        <div class="filtros">
+            <button class="btn-filtro" onclick="setFiltro('ruas', this)"><strong>Ruas</strong></button>
+            <button class="btn-filtro" onclick="setFiltro('sitios', this)"><strong>Sítios</strong></button>
+            <button class="btn-filtro" onclick="setFiltro('serras', this)"><strong>Serras</strong></button>
+            <button class="btn-filtro" onclick="setFiltro('distritos', this)"><strong>Distritos</strong></button>
+            <button class="btn-filtro" onclick="setFiltro('bairros', this)"><strong>Bairros</strong></button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="campoBusca" placeholder="Ex: Rua 03 de maio ou Sítio..." onkeyup="buscar()">
+        </div>
+
+        <div id="resultado"></div>
+    </div>
+    <footer class="rodape-sistema">
+        <div class="container-rodape">
+            <img src="img/rodape.jpeg" alt="Informações de Contato" class="img-rodape">
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
